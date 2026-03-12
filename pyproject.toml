@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "n8n-agent-templates"
+version = "0.1.0"
+description = "Collection of pre-built n8n workflow templates for agent patterns across domains."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "erron.ai"}]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/erron-ai/n8n-agent-templates"
+Issues = "https://github.com/erron-ai/n8n-agent-templates/issues"
+
+[project.scripts]
+n8n-agent-templates = "n8n_agent_templates.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
